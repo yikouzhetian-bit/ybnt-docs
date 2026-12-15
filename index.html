@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>药不能停 (YBNT) — 家庭药箱与长期用药库存管家</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1c1e21;
+      --muted: #5f6672;
+      --accent: #0ea5e9;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b21;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #38bdf8;
+        --border: #2a2f3a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px 60px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+    }
+    h1 { margin: 0 0 10px; font-size: 30px; }
+    .subtitle { color: var(--muted); font-size: 16px; margin: 0 0 28px; }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--bg);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+      text-align: left;
+    }
+    .feat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .feat h3 { margin: 0 0 6px; font-size: 16px; }
+    .feat p { margin: 0; font-size: 14px; color: var(--muted); }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>药不能停 · YBNT</h1>
+      <p class="subtitle">长期用药提醒、多居所药箱库存精算、苹果「用药」同步与出差打包助手<br />Personal Medication Tracker, Multi-Residence Inventory &amp; Travel Packing Assistant</p>
+      <div class="links">
+        <a class="btn primary" href="./support.html">技术支持 / Support</a>
+        <a class="btn" href="./privacy.html">隐私政策 / Privacy Policy</a>
+      </div>
+    </section>
+
+    <div class="features">
+      <div class="feat">
+        <h3>每日用药 &amp; 苹果健康同步</h3>
+        <p>支持定时吃药提醒与锁屏快捷打卡，并可自动同步苹果「健康」中的用药记录、实时扣减当前居所库存。</p>
+      </div>
+      <div class="feat">
+        <h3>多居所药箱 &amp; 出差打包</h3>
+        <p>按城市与居所分仓管理药品余量与保质期，出差或跨城居住时自动计算应携带药量，绝不漏带、不断药。</p>
+      </div>
+      <div class="feat">
+        <h3>拍处方入库 &amp; 医保额度</h3>
+        <p>本地 OCR 识别处方单快速入库，可选开启医保/商保开药额度与保期精算，所有数据仅存于设备与个人 iCloud。</p>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 YBNT (药不能停). All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
